@@ -1,0 +1,55 @@
+{
+  "moduleApproval": "Role Management",
+  "api": "api/v1/service/roles",
+  "apiRole": "api/v1/service/permissions",
+  "apiAllMenu": "api/v1/service/menus",
+  "path": "/role_management",
+  "update": {
+    "id": "role_admin",
+    "name": "ROLE_ADMIN",
+    "menus": [
+      {
+        "id": "7d3dd206-a125-4f6e-be89-cfd93cd9620b",
+        "name": "Customer Management",
+        "crud": false,
+        "readOnly": true
+      },
+      {
+        "id": "200adcb9-190a-4fac-9cbe-428c3612a980",
+        "name": "Due Diligence Approval",
+        "crud": false,
+        "readOnly": true
+      },
+      {
+        "id": "342cac7f-9fba-4fc6-bd48-2150208f7bda",
+        "name": "Transaction Inquiry",
+        "crud": false,
+        "readOnly": true
+      }
+    ]
+  },
+  "updateReject": {
+    "id": "role_admin",
+    "name": "ROLE_ADMIN",
+    "menus": [
+      {
+        "id": "7d3dd206-a125-4f6e-be89-cfd93cd9620b",
+        "name": "Customer Management",
+        "crud": true,
+        "readOnly": false
+      },
+      {
+        "id": "200adcb9-190a-4fac-9cbe-428c3612a980",
+        "name": "Due Diligence Approval",
+        "crud": true,
+        "readOnly": false
+      },
+      {
+        "id": "342cac7f-9fba-4fc6-bd48-2150208f7bda",
+        "name": "Transaction Inquiry",
+        "crud": true,
+        "readOnly": false
+      }
+    ]
+  }
+}

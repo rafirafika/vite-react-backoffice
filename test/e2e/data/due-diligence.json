@@ -1,0 +1,10 @@
+{
+  "moduleApproval": "Customer Management",
+  "apiList": "api/v1/service/ecdd-approval",
+  "apiDetail": "api/v1/service/customers/master-id",
+  "path": "/due_diligence_approval",
+  "findData": {
+    "fullName": "TEST XAREEN@APRIL SIXS.",
+    "idNo": "060406-04-0604"
+  }
+}

@@ -1,0 +1,180 @@
+@import 'react-activity/dist/library.css';
+@import '@/assets/css/font-campaign.css';
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+  cursor: pointer;
+}
+
+.MuiToolbar-regular {
+  height: 4rem;
+}
+
+.MuiCardHeader-root {
+  padding: 0.625rem !important;
+}
+
+.MuiCardHeader-title {
+  font-size: 1.25rem !important;
+}
+
+.MuiCardHeader-action {
+  margin: 0 !important;
+  align-self: center !important;
+}
+
+.MuiCardActions-root {
+  padding: 0.625rem !important;
+}
+
+.MuiFormHelperText-contained {
+  margin-left: 3px !important;
+  margin-right: 3px !important;
+}
+
+.MuiDrawer-paper {
+  overflow: hidden !important;
+}
+
+.hideScrollBar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hideScrollBar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.wordBreakWord {
+  word-break: break-word;
+}
+.wordBreakAll {
+  word-break: break-all;
+}
+.MuiAccordionSummary-root.Mui-expanded {
+  min-height: unset !important;
+}
+.MuiAccordionSummary-content.Mui-expanded {
+  margin: 0.75rem 0 !important;
+}
+
+.mAuto {
+  margin: auto !important;
+}
+
+.greenText {
+  color: green !important;
+}
+.pointer {
+  cursor: pointer;
+}
+
+.toolbar {
+  box-shadow: 0 0.125rem 0.625rem rgba(90, 97, 105, 0.12);
+  padding-left: 16rem !important;
+}
+
+.CustomGrid .MuiDataGrid-columnHeader {
+  background-color: var(--primary-main) !important;
+  color: white;
+}
+
+.CustomGrid .MuiDataGrid-columnHeader .MuiCheckbox-root {
+  color: white;
+}
+
+.datePickerGrey div {
+  color: rgba(0, 0, 0, 0.54);
+}
+.datePickerGrey input {
+  text-align: center;
+}
+
+.redText {
+  color: red !important;
+}
+
+.flexCenter {
+  display: flex;
+  justify-content: center;
+}
+
+.btnToDiv {
+  margin: 0rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0rem;
+}
+
+.wraperBgImage {
+  position: relative;
+  height: 15rem;
+  border-radius: 0.625rem;
+  box-shadow:
+    0px 4px 6px -2px rgba(16, 24, 40, 0.02),
+    0px 4px 16px -6px rgba(16, 24, 40, 0.05);
+  background-size: cover;
+  background-position: center;
+}
+
+.modalWrapper {
+  padding: 1rem;
+  top: 50%;
+  left: 50%;
+  box-shadow:
+    0px 11px 15px -7px rgba(0, 0, 0, 0.2),
+    0px 24px 38px 3px rgba(0, 0, 0, 0.14),
+    0px 9px 46px 8px rgba(0, 0, 0, 0.12);
+  position: absolute;
+  border-radius: 10px;
+  border: 2px solid #000;
+  background-color: #fff;
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.imgFullFit {
+  max-width: 60vw;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
+.videoWrapper {
+  width: 80vw;
+  aspect-ratio: 2/1;
+}
+.styleRow {
+  padding-top: 0.313rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.313rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid rgb(239, 239, 239);
+}
+
+.styleLastRow {
+  padding-top: 0.313rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.313rem;
+}
+
+.italicUnder {
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.drawHtmlFromString p {
+  margin: 0rem;
+}
+.drawHtmlFromString a:hover {
+  text-decoration: underline;
+}
+.drawHtmlFromString a:hover span {
+  text-decoration: underline;
+}

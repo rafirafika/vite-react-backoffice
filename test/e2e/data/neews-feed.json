@@ -1,0 +1,28 @@
+{
+  "moduleApproval": "News Feeds",
+  "api": "api/v1/service/feeds",
+  "path": "/news_feed",
+  "create": {
+    "isActive": true,
+    "id": "NWSFE2E",
+    "name": "News Feeds Test E2E",
+    "descriptionEn": "description News Feeds Test E2E",
+    "imageUrl": "https://www.kaf.com.my/Portals/0/Images/Banner/KIBBanner.jpg",
+    "articleUrlEn": "https://www.kaf.com.my/#price",
+    "publishDateFrom": "",
+    "publishDateTo": ""
+  },
+  "update": {
+    "isActive": false,
+    "id": "NWSFE2E",
+    "name": "News Feeds Test E2E Update",
+    "descriptionEn": "description News Feeds Test E2E Update",
+    "imageUrl": "https://www.kaf.com.my/Portals/0/Images/Banner/KIF.jpg",
+    "articleUrlEn": "https://www.kaf.com.my/LinkClick.aspx?fileticket=uiIXTQng2A0%3d&portalid=0",
+    "publishDateFrom": "",
+    "publishDateTo": ""
+  },
+  "dataTesting": {
+    "restrictedImg": "https://images.unsplash.com/photo-1791542877888-1e019b86fd9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  }
+}

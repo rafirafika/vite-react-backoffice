@@ -1,0 +1,26 @@
+{
+  "moduleApproval": "Customer Management",
+  "apiList": "api/v1/service/customers",
+  "apiDetail": "api/v1/service/customers/master-id",
+  "apiCheckPostCode": "api/v3/postalCode",
+  "apiGetStatus": "api/v1/account-status/",
+  "apiGetCashPortfolio": "api/v1/customer-holding/",
+  "apiGetEcddDoc": "api/v1/service/ecdd-approval",
+  "path": "/customer_management",
+  "update": {
+    "emailFind": "duma1-edit-e2e@yopmail.com",
+    "data": {
+      "email": "duma1-edit@yopmail.com",
+      "areaCode": "62",
+      "mobileNo": "232243256",
+      "country": "Malaysia",
+      "state": "Johor",
+      "city": "Kota Tinggi",
+      "postCode": "81900",
+      "line1": "No 9, Jlan kogent timur"
+    }
+  },
+  "findData": {
+    "email": "rafifika.ifi@gmail.com"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "moduleApproval": "Campaign",
+  "api": "api/v1/service/campaign",
+  "path": "/campaign",
+  "create": {
+    "id": "CPGE2E1",
+    "name": "Campaign Test E2E Update",
+    "type": "Web",
+    "desc": "Campaign Test E2E for WEB",
+    "extUrl": "https://www.kaf.com.my/Portals/0/Users/028/28/28/Scammer%20Alert.pdf?ver=cZoWrWp92DDh5wjEQc1XcQ%3d%3d",
+    "startDate": "today+2month",
+    "endDate": "startDate+2month"
+  },
+  "update": {
+    "id": "CPGE2E1",
+    "name": "Campaign Test E2E Update",
+    "type": "Web",
+    "desc": "Campaign Test E2E for WEB Update",
+    "extUrl": "https://www.kaf.com.my/LinkClick.aspx?fileticket=XBkzLDeJat0%3d&portalid=0",
+    "startDate": "today+3month",
+    "endDate": "startDate+3month"
+  }
+}

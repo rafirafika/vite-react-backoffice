@@ -1,0 +1,247 @@
+{
+  "moduleApproval": "Risk Questionnaire",
+  "api": "api/v1/services/risk-profiles",
+  "path": "/risk_questionnaire",
+  "create": {
+    "code": "RQUESTE2E",
+    "name": "Questionaire Automation",
+    "startFrom": "+3years",
+    "endDate": "starFrom+1years",
+    "section": [
+      {
+        "cd": "A",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "Your current age",
+            "options": [
+              {
+                "id": "options",
+                "text": "Above 60",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Above 18 to 30",
+                "score": "2"
+              },
+              {
+                "id": "options",
+                "text": "Above 31 to 60",
+                "score": "3"
+              }
+            ]
+          },
+          {
+            "id": "questions",
+            "text": "Your annual income",
+            "options": [
+              {
+                "id": "options",
+                "text": "<= RM 60,000",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "RM 60,001 - RM 120,000",
+                "score": "2"
+              },
+              {
+                "id": "options",
+                "text": ">RM 240,0001",
+                "score": "3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cd": "B",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "What is your investment objective?",
+            "options": [
+              {
+                "id": "options",
+                "text": "To preserve my capital",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "To achieve income /returns slightly better than deposits",
+                "score": "2"
+              }
+            ]
+          },
+          {
+            "id": "questions",
+            "text": "How long do you want to invest your money for?",
+            "options": [
+              {
+                "id": "options",
+                "text": "< 1 year",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "1-3 years",
+                "score": "2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cd": "C",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "What is your highest level of education?",
+            "options": [
+              {
+                "id": "options",
+                "text": "Primary",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Secondary",
+                "score": "2"
+              }
+            ]
+          },
+          {
+            "id": "questions",
+            "text": "Which of these investment types have you held, traded or had experience in the past?",
+            "options": [
+              {
+                "id": "options",
+                "text": "Cash / Saving / Deposits",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Bonds / Sukuk / Fixed Income Securities",
+                "score": "2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "update": {
+    "code": "RQUESTE2E",
+    "name": "Questionaire Automation Update",
+    "startFrom": "+4years",
+    "endDate": "starFrom+1years",
+    "section": [
+      {
+        "cd": "A",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "How many dependents do you have (including yourself)?",
+            "options": [
+              {
+                "id": "options",
+                "text": "1",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "2",
+                "score": "2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cd": "B",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "What is your expected return per annum?",
+            "options": [
+              {
+                "id": "options",
+                "text": "0-4%",
+                "score": "1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cd": "C",
+        "questions": [
+          {
+            "id": "questions",
+            "text": "In order to achieve high returns, you are willing to accept?",
+            "options": [
+              {
+                "id": "options",
+                "text": "0% capital reduction",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Up to 10% capital reduction",
+                "score": "2"
+              }
+            ]
+          },
+          {
+            "id": "questions",
+            "text": "If Net Asset Value (NAV) of the fund that you invest fall, you will?",
+            "options": [
+              {
+                "id": "options",
+                "text": "Redeem and hold cash",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Hold on to it, no action taken",
+                "score": "2"
+              },
+              {
+                "id": "options",
+                "text": "Switch to another fund",
+                "score": "3"
+              }
+            ]
+          },
+          {
+            "id": "questions",
+            "text": "Which of the following best describes your experience in investment as an investor?",
+            "options": [
+              {
+                "id": "options",
+                "text": "No experience (0 year)",
+                "score": "1"
+              },
+              {
+                "id": "options",
+                "text": "Inexperienced (1-3 years)",
+                "score": "2"
+              },
+              {
+                "id": "options",
+                "text": "Some experience (3-5 years)",
+                "score": "3"
+              },
+              {
+                "id": "options",
+                "text": "Experienced (5-7 years)",
+                "score": "4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

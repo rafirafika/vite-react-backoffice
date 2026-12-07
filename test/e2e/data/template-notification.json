@@ -1,0 +1,25 @@
+{
+  "moduleApproval": "Template Notification",
+  "api": "api/v1/service/notifications",
+  "path": "/template_notification",
+  "update": {
+    "code": "ZNE2E1",
+    "name": "Template Test for Frontend Automation Test",
+    "description": "Template for Frontend Automation Test Update",
+    "email": "Subject Template Email",
+    "emailEN": "Content email - english\nUt enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "emailMY": "Content email - malaysia\nExcepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "sms": "Content sms - Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "mobile": "Content mobile - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  },
+  "updateReject": {
+    "code": "ZNE2E1",
+    "name": "Template Test for Frontend Automation Test",
+    "description": "Reject Description",
+    "email": "Subject Email Reject",
+    "emailEN": "Content email - reject",
+    "emailMY": "Content email - reject",
+    "sms": "Content sms - reject",
+    "mobile": "Content mobile - reject"
+  }
+}

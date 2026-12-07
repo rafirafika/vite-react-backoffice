@@ -1,0 +1,18 @@
+{
+  "moduleApproval": "System Configuration",
+  "api": "api/v1/service/sys-config",
+  "apiListDomain": "api/v1/service/sys-config/asset_domain_whitelist",
+  "path": "/system_configuration",
+  "update": {
+    "code": "web_max_image",
+    "value": "7",
+    "description": "maximum image for data marketing page web version"
+  },
+  "updateReject": {
+    "code": "web_max_image",
+    "value": "10",
+    "description": "maximum image for data marketing page web version update reject"
+  },
+  "codeDataBool": "is_kdb_bank_only_for_redemption",
+  "codeDataTime": "transaction_cut_off_time"
+}

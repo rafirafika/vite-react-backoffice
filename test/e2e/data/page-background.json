@@ -1,0 +1,24 @@
+{
+  "moduleApproval": "Page Background Configuration",
+  "api": "api/v1/service/page-backgrounds",
+  "path": "/page_background_configuration",
+  "create": {
+    "id": "PGBGE2E",
+    "name": "Page BackGround Test E2E",
+    "imageUrlWeb": "https://www.kaf.com.my/Portals/0/Images/Banner/KIBBanner.jpg",
+    "imageUrlMobile": "https://www.kaf.com.my/Portals/0/KIB/Product/MoneyMarket.jpg",
+    "publishDateFrom": "",
+    "publishDateTo": ""
+  },
+  "update": {
+    "id": "PGBGE2E",
+    "name": "Page BackGround Test E2E Update",
+    "imageUrlWeb": "https://www.kaf.com.my/Portals/0/Images/Banner/KIF.jpg",
+    "imageUrlMobile": "https://www.kaf.com.my/Portals/0/KIB/Product/FixedIncome.jpg",
+    "publishDateFrom": "",
+    "publishDateTo": ""
+  },
+  "dataTesting": {
+    "restrictedImg": "https://images.unsplash.com/photo-1791542877888-1e019b86fd9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  }
+}

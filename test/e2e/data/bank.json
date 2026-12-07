@@ -1,0 +1,28 @@
+{
+  "moduleApproval": "bank",
+  "api": "api/v1/service/banks",
+  "path": "/bank_management",
+  "create": {
+    "code": "BANKE2E",
+    "name": "Bank Test E2E",
+    "swiftCode": "swifttest",
+    "isRedeemable": true,
+    "isBuyable": true,
+    "fpxBankCode": "PHBM",
+    "logo": "https://kafefunds.com.my/assets/bank_logos/CITIBANK_BERHAD.png",
+    "description": "Bank Test Create e2e"
+  },
+  "update": {
+    "code": "BANKE2E",
+    "name": "Bank Test E2E update",
+    "swiftCode": "swiftupdate",
+    "isRedeemable": false,
+    "isBuyable": false,
+    "fpxBankCode": "PHBM",
+    "logo": "https://kafefunds.com.my/assets/bank_logos/ALLIANCE_BANK_BERHAD.png",
+    "description": "Bank Test Create e2e update"
+  },
+  "dataTesting": {
+    "restrictedImg": "https://images.unsplash.com/photo-1791542877888-1e019b86fd9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  }
+}

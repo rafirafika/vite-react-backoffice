@@ -1,0 +1,20 @@
+{
+  "moduleApproval": "Parameter Maintenance",
+  "apiDetail": "api/v1/service/lov/lov_categories",
+  "apiList": "api/v1/service/lov",
+  "apiLovCategory": "api/v1/service/lov/lov_categories?size=-1",
+  "path": "/parameter_maintenance",
+  "codeParamCreate": "state",
+  "create": {
+    "code": "STATEE2E",
+    "parent": "Malaysia",
+    "name": "State Test",
+    "description": "State Test Create e2e"
+  },
+  "update": {
+    "code": "STATEE2E",
+    "parent": "Indonesia",
+    "name": "State Test update",
+    "description": "State Test Create e2e update"
+  }
+}

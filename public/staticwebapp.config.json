@@ -1,0 +1,22 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/assets/*",
+      "/css/*",
+      "/fonts/*",
+      "/images/*",
+      "/js/*",
+      "/*.{png,jpg,jpeg,gif,svg,webp,ico,css,js,woff,woff2,eot,ttf,otf}"
+    ]
+  },
+  "globalHeaders": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; style-src 'self' 'unsafe-inline' https://rsms.me; font-src 'self' https://rsms.me; img-src 'self' data: https: blob:; media-src 'self' https://*.kaf.com.my; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com;"
+  },
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html",
+      "statusCode": 404
+    }
+  }
+}

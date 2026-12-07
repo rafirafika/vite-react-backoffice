@@ -1,0 +1,30 @@
+{
+  "api": "api/v1/service/activity-logs",
+  "path": "/activity_logs",
+  "modulesEdit": [
+    "Role Management",
+    "Customer Management",
+    "System Configuration",
+    "Parameter Maintenance",
+    "Risk Questionnaire",
+    "Risk Profile Category",
+    "Template Notification",
+    "Fund Management",
+    "Landing Pages",
+    "Feeds",
+    "Campaign",
+    "Page Background Configuration",
+    "Bank Management",
+    "Due Diligence Approval",
+    "Purchase Guide Configuration"
+  ],
+  "modulesAdd": [
+    "Parameter Maintenance",
+    "Risk Questionnaire",
+    "Fund Management",
+    "Feeds",
+    "Campaign",
+    "Page Background Configuration",
+    "Bank Management"
+  ]
+}

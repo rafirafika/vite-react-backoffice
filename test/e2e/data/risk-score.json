@@ -1,0 +1,9 @@
+{
+  "moduleApproval": "Risk Profile",
+  "api": "api/v1/services/risk-score",
+  "path": "/risk_profile_category",
+  "update": {
+    "name": "flow test name",
+    "description": "flow test desc"
+  }
+}

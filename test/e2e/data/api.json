@@ -1,0 +1,6 @@
+{
+  "apiApprovalMnt": "api/v1/service/approval-tasks",
+  "apiModuleApproval": "api/v1/service/lov/approval_task_modules",
+  "apiAllMenu": "api/v1/service/menus",
+  "apiMenuRole": "api/v1/service/permissions"
+}
